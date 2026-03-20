@@ -1,28 +1,10 @@
-#Variavel é um nome que se dar para algum valor ou alguma coisa específic a que evita ter que digitar todas as vezes que precisa revisar. Este é um comenrtário
-
-Faturamento=1000
-Custo=700
-Lucro=faturamento-custo
-
-#comentário 
+#variavel e o nome que se da para algo ou coisa especifica evita ter que digitar novamente toda vez que precisar alterar. este e um comentario
+faturamento = 1000
+custo = 700
+lucro = faturamento - custo
 print("o faturamento foi de", 1000)
-print('o custo foi de', 700")
-print("o lucro foi de ")
-
-# As aspas só servem para texto. Este é um comentário.
-
-# int numeros inteiros variavel booleano, true or fa
-
-
-margem_lucro
-print("a margem do lucro foi de", margem_lucro)
-
-#porcentagem 10% no python é 0.1
-
-email
-print("email@gmail.com")
-
-#round é uma função de arredondar
-
-margem/lucro
-#
+print("o custo foi de", 700)
+print("0 lucro foi de", 1000 - 700)#este e um comentario as aspas so servem para texto e inserir virgulas apos as aspas numero
+#int numeros inteiros
+#variavel do booleano descobre se e verdadeiro ou falso, true or false
+#numeros com casa decimal flat
